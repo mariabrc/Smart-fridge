@@ -1,0 +1,7 @@
+path: ./dataset_final
+train: images/train
+val: images/val
+test: images/test
+
+nc: 10
+names: ['branza', 'broccoli', 'mar', 'ou', 'lapte', 'banana', 'carne', 'morcov', 'iaurt', 'pui']
